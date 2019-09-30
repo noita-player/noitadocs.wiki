@@ -2,8 +2,17 @@ Noita is currently a **32-bit** ~20MB single PE file. SDL2 and Lua5.1 are dynami
 
 | Statically Linked library               | IDA FLIRT db |
 |-----------------------------------------|--------------|
-| `C++ stdlib (from VS2013 / MSVC 12.0)`  | ❌           |
+| libcpmt (MSVC 12.0 C++ STL)             | ❌           |
+| libcmt (MSVC 12.0 C STL)                | ❌           |
+| libvcruntime                            | ❌           |
 | a few misc vcruntime methods            | ✔️ vc32rtf.sig, vc6win.sig |
+
+For the missing vc12 libraries, a decent temporary workaround is to load these from [here](https://github.com/Maktm/FLIRTDB):
+```
+FLIRT signature: C++ Standard Library x86 (MSVC 15, /MT)
+FLIRT signature: Visual C Runtime x86 (MSVC 15)
+FLIRT signature: MSVC C Standard Library for x86 (/MT)
+```
 
 ### RTTI
 Noita has extensive RTTI information! Grab [classinformer for IDA](https://github.com/ecx86/classinformer-ida7) from their releases page, extract it to your plugins folder. Not providing a dump of the RTTI classes at this time - we'll release versioned dumps if the developers obfuscate/strip this information.
