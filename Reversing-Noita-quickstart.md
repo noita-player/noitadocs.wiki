@@ -15,7 +15,7 @@ FLIRT signature: MSVC C Standard Library for x86 (/MT)
 ```
 
 ### RTTI
-Noita has extensive RTTI information! Grab [classinformer for IDA](https://github.com/ecx86/classinformer-ida7) from their releases page, extract it to your plugins folder. Not providing a dump of the RTTI classes at this time - we'll release versioned dumps if the developers obfuscate/strip this information.
+Noita has extensive RTTI information! Grab [classinformer for IDA](https://github.com/ecx86/classinformer-ida7) from their releases page, extract it to your plugins folder. [Here's a pretty diagram that shows all class inheritance, ctrl+f to zoom around it. Works best in Chrome.](https://raw.githubusercontent.com/noita-player/noitadocs/master/content/0.1.2/susanrtti.svg?sanitize=true)
 
 #### Interesting classes
 * `WizardPakFileDevice` - Guess what `wak` in `data.wak` stands for? `Wizard pAK`! 
