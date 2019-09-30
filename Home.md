@@ -1,5 +1,5 @@
 ## Reversing
-[Quickstart (IDA plugins, classes, assets, ...)](../Reversing-Noita-quickstart)
+[Quickstart (IDA plugins, classes, assets, ...)](./Reversing-Noita-quickstart)
 
 ## Tooling
 ### [wakman.py](../../tools/wakman)
