@@ -1,0 +1,5 @@
+# General info
+Noita is currently a **32-bit** ~20MB single PE file. Investigation for what all is statically linked into the binary for creating FLIRT signatures is ongoing. SDL2 and Lua5.1 are dynamically linked.
+
+### RTTI
+Noita has extensive RTTI information! Grab [classinformer for IDA](https://github.com/ecx86/classinformer-ida7) from their releases page, extract it to your plugins folder. Not providing a dump of the RTTI classes at this time - we'll release versioned dumps if the developers obfuscate/strip this information.
