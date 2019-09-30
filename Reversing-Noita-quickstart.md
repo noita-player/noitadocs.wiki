@@ -1,4 +1,3 @@
-# General info
 Noita is currently a **32-bit** ~20MB single PE file. SDL2 and Lua5.1 are dynamically linked. Investigation for what all is statically linked into the binary for creating FLIRT signatures is ongoing, currently we know: `C++ stdlib (from VS2013 / MSVC 12.0)`, xxxxx
 
 ### RTTI
@@ -6,3 +5,16 @@ Noita has extensive RTTI information! Grab [classinformer for IDA](https://githu
 
 #### Interesting classes
 * `WizardPakFileDevice` - Guess what `wak` in `data.wak` stands for? `Wizard pAK`! 
+
+## Asset layout
+#### Scripts / data.wak
+Much of the game is comprised of lua5.1 scripts contained within [data.wak](../data.wak). Use wakman.py in this repo to extract this archive. The structure of their lua project is like so:
+```
+put "tree extracted" here
+```
+
+#### Images
+???
+
+#### Audio
+???
