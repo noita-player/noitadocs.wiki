@@ -1,5 +1,3 @@
-# noita assets
-
 not interested in reverse engineering? [click here](../../tree/master/tools) to skip to the tool release. 
 
 ## disclaimer for developers reading this
