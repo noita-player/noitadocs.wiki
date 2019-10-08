@@ -1,11 +1,11 @@
 # noita assets
 
-not interested in reverse engineering? click here to skip to the tool release. 
+not interested in reverse engineering? [click here](../../tree/master/tools) to skip to the tool release. 
 
 ## disclaimer for developers reading this
 don't obfuscate your game after reading how I did this. it's a waste of your time (and money, if you contract Denuvo or similar). if you want help on hiding -only- your secrets and keeping your game friendly to modders, hit a professional up on [the feet crew discord](https://discord.gg/9snCVHT). despite my tone, everyone appreciates your work.
 
-released early because I do not care about your game's credits or if you sabotage your game's success by refusing to assist modders. a general recommendation for the future is **do not** threaten to hurt yourself to manipulate people, ok!
+released early because I do not care about your game's credits or if you sabotage your game's success by refusing to assist modders. a general recommendation for the future is **do not** threaten to [hurt yourself](https://i.imgur.com/Lt9HUBA.png) to manipulate people, ok!
 
 greets to the noita research server, hopefully y'all sperged out reading the contents of data.wak already and have some fun secrets to post on the 11th. 
 
@@ -245,4 +245,5 @@ bp 010d71d0 ".printf \"file: %ma offset: %X\n\", (@ebp-110h), poi(@esi+28h)"
 
 # utils appendix
 [findcrypt2](https://github.com/you0708/ida/tree/master/idapython_tools/findcrypt)
-[poro.sig - a FLIRT sig set for their "run_poro" core engine built with vc12+release+/MT]()
+
+[poro.sig - a FLIRT sig set for their "run_poro" core engine built with vc12+release+/MT](../../tree/master/content/0.1.2/poro.sig)
